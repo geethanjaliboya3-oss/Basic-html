@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> <meta charset="UTF">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Lesson 5: Interactive Forms with External CSS</title>
+        <!--LINK TO EXTERNAL CSS FILE-->
+        <link rel="stylesheet" href="style.css">
+    </head>
+      <body>
+        <h2>User registration Form</h2>
+        <form action="#" method="POST">
+            <P>
+                <label for="student-name">FULL NAME:</label>
+                <input type="text" id="student-name"
+                name="studentName" placeholder="geethu" required>
+            </P>
+            <p> 
+               <label for="student-email">Email Address:</label>
+                <input type="text" id="student-email"
+                name="studentemail" placeholder="geethanjalii@.com" required>
+            </p>
+            <p>
+                <label for="experience">current coding experience:</label>
+                <select id="experience" name="experiencelevel">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+
+                </select>
+            </p>
+            <p>
+                <label>Preferred Learning Mode:</label><br>
+                Online:
+                <input type="radio" id="online">
+                Inperson:
+                <input type="radio" id="inperson"
+            </p>
+            <p>
+                <label>Languages you want to learn:</label><br>
+                HTML:   
+                <input type="checkbox" id="html">
+                CSS: 
+                <input type="checkbox" id="css">
+            </p>
+
+            <p>
+                <label for="comments">Additional Notes</label><br>
+                <textarea id="comments" name="use comments"
+                rows="4" placeholder="type your text here"></textarea>
+            </p>
+            <p>
+             <button type="submit">Submit</button>
+             <button type="reset">Reset</button>
+            </p>
+
+        </form>
+      </body>
+</html>    
+
+    
+        
